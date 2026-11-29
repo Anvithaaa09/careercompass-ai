@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-ivory: #F3EFE5;
+  --color-ivory-elevated: #FAF7F0;
+  --color-ivory-muted: #EAE4D5;
+  --color-forest: #19352F;
+  --color-eucalyptus: #2D5D53;
+  --color-wine: #873F4B;
+  --color-rosehip: #B56571;
+  --color-terracotta: #C66B4F;
+  --color-brass: #B69A70;
+  --color-amber: #D4A359;
+  --color-sage: #AAB5A0;
+  --color-sage-wash: #DCE2D4;
+  --color-charcoal: #292C29;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F3EFE5;
+    color: #292C29;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+
+  :focus-visible {
+    outline: 2px solid #19352F;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.headline-balance {
+  text-wrap: balance;
+}
+
+/* Subtle editorial ambient wash */
+.editorial-hero-wash {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(212, 163, 89, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 86% 24%, rgba(45, 93, 83, 0.10) 0%, transparent 46%),
+    radial-gradient(circle at 72% 84%, rgba(198, 107, 79, 0.10) 0%, transparent 44%);
+}
+
+/* Editorial Range Slider */
+input[type="range"].editorial-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, rgba(25, 53, 47, 0.25), rgba(198, 107, 79, 0.35));
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #19352F;
+  border: 2px solid #F3EFE5;
+  box-shadow: 0 2px 6px rgba(25, 53, 47, 0.28);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].editorial-range::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: #C66B4F;
+}
+
+input[type="range"].editorial-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #19352F;
+  border: 2px solid #F3EFE5;
+  box-shadow: 0 2px 6px rgba(25, 53, 47, 0.28);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

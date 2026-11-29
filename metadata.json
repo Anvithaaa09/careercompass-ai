@@ -1,0 +1,8 @@
+{
+  "name": "CareerCompass AI",
+  "description": "An editorial AI-powered career development platform offering personalized tech career recommendations, skill gap analysis, and 12-week learning roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
