@@ -98,3 +98,14 @@
 ├── .env.example
 └── package.json
 ```
+🚀 Live Demo
+
+https://careercompass-ai-nigg.onrender.com
+
+🎥 Project Demonstration
+
+"Watch Demo Video" (https://drive.google.com/file/d/1w0RLznO2E9CiUOOF2YobFMtUGZ2wz4dR/view?usp=sharing)
+
+💻 Source Code
+
+"GitHub Repository" (https://github.com/Anvithaaa09/careercompass-ai)
